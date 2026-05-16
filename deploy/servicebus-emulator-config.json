@@ -1,0 +1,45 @@
+{
+  "UserConfig": {
+    "Namespaces": [
+      {
+        "Name": "sbemulatorns",
+        "Topics": [
+          {
+            "Name": "mixpay.transfers",
+            "Subscriptions": [
+              { "Name": "notifications-webhooks" },
+              { "Name": "compliance-screening" },
+              { "Name": "ledger-settlement" },
+              { "Name": "pricing-ingest" },
+              { "Name": "audit-warehouse" }
+            ]
+          },
+          {
+            "Name": "mixpay.clients",
+            "Subscriptions": [
+              { "Name": "compliance-lifecycle" },
+              { "Name": "audit-warehouse" }
+            ]
+          },
+          {
+            "Name": "mixpay.conversion",
+            "Subscriptions": [
+              { "Name": "notifications-webhooks" },
+              { "Name": "audit-warehouse" }
+            ]
+          },
+          {
+            "Name": "mixpay.audit",
+            "Subscriptions": [
+              { "Name": "data-exports-warehouse" }
+            ]
+          }
+        ],
+        "Queues": [
+          { "Name": "mixpay.exports.jobs" },
+          { "Name": "mixpay.webhooks.dispatch" }
+        ]
+      }
+    ]
+  }
+}
